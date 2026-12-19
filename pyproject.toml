@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bd-address-normalizer"
+version = "0.1.0"
+description = "Normalize and score Bangladesh delivery addresses (Bangla/Banglish/English) before dispatch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Abu Samet Ibna Haque" },
+]
+keywords = ["bangladesh", "address", "courier", "f-commerce", "cod", "bangla"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+bd-address = "bd_address_normalizer.cli:main"
+
+[tool.setuptools]
+packages = ["bd_address_normalizer"]
