@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0a1628"/>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#c9a227"/>
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="30" y="105" width="200" height="90" rx="14" fill="#13294b" stroke="#c9a227" stroke-width="2"/>
+    <text x="130" y="142" font-size="21" font-weight="700" fill="#ffffff">Free-text</text>
+    <text x="130" y="170" font-size="21" font-weight="700" fill="#ffffff">address</text>
+    <text x="130" y="222" font-size="15" fill="#7f8ea8">chat · form · CSV</text>
+
+    <rect x="290" y="105" width="200" height="90" rx="14" fill="#13294b" stroke="#3d5a86" stroke-width="2"/>
+    <text x="390" y="142" font-size="21" font-weight="700" fill="#ffffff">Parse</text>
+    <text x="390" y="170" font-size="16" fill="#b8c4d8">phone · house · road</text>
+    <text x="390" y="222" font-size="15" fill="#7f8ea8">Bangla digits folded</text>
+
+    <rect x="550" y="105" width="220" height="90" rx="14" fill="#13294b" stroke="#3d5a86" stroke-width="2"/>
+    <text x="660" y="142" font-size="21" font-weight="700" fill="#ffffff">Resolve place</text>
+    <text x="660" y="170" font-size="16" fill="#b8c4d8">64 districts · aliases</text>
+    <text x="660" y="222" font-size="15" fill="#7f8ea8">ambiguity never guessed</text>
+
+    <rect x="830" y="60" width="330" height="80" rx="14" fill="#13294b" stroke="#c9a227" stroke-width="2"/>
+    <text x="995" y="95" font-size="21" font-weight="700" fill="#ffffff">Score + grade</text>
+    <text x="995" y="122" font-size="16" fill="#b8c4d8">courier_ready / needs_confirmation / not_ready</text>
+
+    <rect x="830" y="175" width="330" height="80" rx="14" fill="#13294b" stroke="#3d5a86" stroke-width="2"/>
+    <text x="995" y="210" font-size="21" font-weight="700" fill="#ffffff">Ask, don't guess</text>
+    <text x="995" y="237" font-size="16" fill="#b8c4d8">EN + BN confirmation questions</text>
+
+    <line x1="232" y1="150" x2="286" y2="150" stroke="#c9a227" stroke-width="3" marker-end="url(#arr)"/>
+    <line x1="492" y1="150" x2="546" y2="150" stroke="#c9a227" stroke-width="3" marker-end="url(#arr)"/>
+    <line x1="772" y1="135" x2="826" y2="105" stroke="#c9a227" stroke-width="3" marker-end="url(#arr)"/>
+    <line x1="772" y1="168" x2="826" y2="208" stroke="#c9a227" stroke-width="3" marker-end="url(#arr)"/>
+  </g>
+</svg>
